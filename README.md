@@ -1,4 +1,4 @@
-# Hi, I'm Jagadish Choudhary 👋
+# Hi, I'm Jagadish Choudhary 
 
 **ECE Undergrad | Hardware & C Programmer | Builder**
 
