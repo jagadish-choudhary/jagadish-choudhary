@@ -5,7 +5,7 @@
 I am an Electronics and Communication Engineering student bridging the gap between physical hardware and low-level software. I build embedded/IoT systems, prototype circuits, and write the C/C++ code that makes them run.
 
 ### 🚀 What I'm Up To
-- 🔭 **Currently building:** Developing a non-contact and hybrid vital-sign monitoring system using sensors to monitor heart rate, respiratory rate, and body surface temperature in real time along with SpO2 on an oled display with sos capabilities
+- 🔭 **Currently building:** Developing a non-contact-hybrid vital-sign monitoring system using sensors to monitor heart rate, respiratory rate, and body surface temperature in real time along with SpO2 on an oled display with sos capabilities
 - 🌱 **Currently learning:** Deep diving into C programming and Machine Learning.
 - 🤝 **Looking to collaborate on:** Hackathons, IoT solutions, and embedded systems projects.
 - ⚡ **Fun fact:** I get so invested in group projects that I often end up contributing beyond my assigned role, researching, troubleshooting and making sure things actually work!
